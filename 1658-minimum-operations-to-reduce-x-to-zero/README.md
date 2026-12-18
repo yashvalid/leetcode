@@ -7,7 +7,7 @@
 
 | Metric | Value | Beats |
 | --- | --- | --- |
-| Runtime | 2 ms | 90.5% |
+| Runtime | 6 ms | 29.1% |
 | Memory | 102.4 MB | 57.2% |
 
 ## Problem Description
