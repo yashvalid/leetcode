@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+select actor_id, director_id from ActorDirector group by actor_id, director_id having count((select count(actor_id) from ActorDirector) + (select count(director_id) from ActorDirector)) >= 3
