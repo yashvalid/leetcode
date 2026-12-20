@@ -8,12 +8,12 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 
 | Total | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **506** | 357 | 129 | 20 |
+| **507** | 358 | 129 | 20 |
 
 ## By Difficulty
 
 <details>
-<summary><strong>Easy (357)</strong></summary>
+<summary><strong>Easy (358)</strong></summary>
 
 | # | Problem | Topics | Solution |
 | ---: | --- | --- | :---: |
@@ -360,6 +360,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2778 | [Sum of Squares of Special Elements](https://leetcode.com/problems/sum-of-squares-of-special-elements/) | `Array`, `Enumeration` | [C++](./2778-sum-of-squares-of-special-elements/solution.cpp) |
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | `Array`, `Hash Table`, `Sorting` | [C++](./2784-check-if-array-is-good/solution.cpp) |
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | `Array`, `String` | [C++](./2788-split-strings-by-separator/solution.cpp) |
+| 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | `Math` | [C++](./2806-account-balance-after-rounded-purchase/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | `Array`, `Hash Table`, `Math` | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | `Math`, `Simulation` | [C++](./3360-stone-removal-game/solution.cpp) |
@@ -1341,7 +1342,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 </details>
 
 <details>
-<summary><strong>Math (47)</strong></summary>
+<summary><strong>Math (48)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -1380,6 +1381,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2535 | [Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) | Easy | [C++](./2535-difference-between-element-sum-and-digit-sum-of-an-array/solution.cpp) |
 | 2729 | [Check if The Number is Fascinating](https://leetcode.com/problems/check-if-the-number-is-fascinating/) | Easy | [C++](./2729-check-if-the-number-is-fascinating/solution.cpp) |
 | 2748 | [Number of Beautiful Pairs](https://leetcode.com/problems/number-of-beautiful-pairs/) | Easy | [C++](./2748-number-of-beautiful-pairs/solution.cpp) |
+| 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | Easy | [C++](./2806-account-balance-after-rounded-purchase/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | Easy | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [C++](./3360-stone-removal-game/solution.cpp) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | [C++](./3411-maximum-subarray-with-equal-products/solution.cpp) |
@@ -2444,7 +2446,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## All Problems
 
 <details open>
-<summary><strong>All Solved Problems (506)</strong></summary>
+<summary><strong>All Solved Problems (507)</strong></summary>
 
 | # | Problem | Difficulty | Topics | Solution |
 | ---: | --- | :---: | --- | :---: |
@@ -2920,6 +2922,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2778 | [Sum of Squares of Special Elements](https://leetcode.com/problems/sum-of-squares-of-special-elements/) | Easy | `Array`, `Enumeration` | [C++](./2778-sum-of-squares-of-special-elements/solution.cpp) |
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | Easy | `Array`, `Hash Table`, `Sorting` | [C++](./2784-check-if-array-is-good/solution.cpp) |
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | Easy | `Array`, `String` | [C++](./2788-split-strings-by-separator/solution.cpp) |
+| 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | Easy | `Math` | [C++](./2806-account-balance-after-rounded-purchase/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
