@@ -5,10 +5,12 @@ public:
 
         for(int i = 0; i < s.length(); i++){
             if(s[i] == 'i'){
-                reverse(ans.begin(), ans.end());
+                string temp = "";
+                for(int j = ans.length() - 1; j >= 0; j--)
+                    temp += ans[j];
+                ans = temp;
             } else ans += s[i];
         }
-
         return ans;
     }
 };
