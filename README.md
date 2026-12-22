@@ -8,12 +8,12 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 
 | Total | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **508** | 359 | 129 | 20 |
+| **509** | 360 | 129 | 20 |
 
 ## By Difficulty
 
 <details>
-<summary><strong>Easy (359)</strong></summary>
+<summary><strong>Easy (360)</strong></summary>
 
 | # | Problem | Topics | Solution |
 | ---: | --- | --- | :---: |
@@ -362,6 +362,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | `Array`, `String` | [C++](./2788-split-strings-by-separator/solution.cpp) |
 | 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | `Math` | [C++](./2806-account-balance-after-rounded-purchase/solution.cpp) |
 | 2810 | [Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard/) | `String`, `Simulation` | [C++ (2)](./2810-faulty-keyboard) |
+| 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [C++](./2824-count-pairs-whose-sum-is-less-than-target/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | `Array`, `Hash Table`, `Math` | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | `Math`, `Simulation` | [C++](./3360-stone-removal-game/solution.cpp) |
@@ -547,7 +548,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## By Topics
 
 <details>
-<summary><strong>Array (251)</strong></summary>
+<summary><strong>Array (252)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -778,6 +779,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2778 | [Sum of Squares of Special Elements](https://leetcode.com/problems/sum-of-squares-of-special-elements/) | Easy | [C++](./2778-sum-of-squares-of-special-elements/solution.cpp) |
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | Easy | [C++](./2784-check-if-array-is-good/solution.cpp) |
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | Easy | [C++](./2788-split-strings-by-separator/solution.cpp) |
+| 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | [C++](./2824-count-pairs-whose-sum-is-less-than-target/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
@@ -1092,7 +1094,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 </details>
 
 <details>
-<summary><strong>Sorting (61)</strong></summary>
+<summary><strong>Sorting (62)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -1153,6 +1155,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2706 | [Buy Two Chocolates](https://leetcode.com/problems/buy-two-chocolates/) | Easy | [C++](./2706-buy-two-chocolates/solution.cpp) |
 | 2733 | [Neither Minimum nor Maximum](https://leetcode.com/problems/neither-minimum-nor-maximum/) | Easy | [C++](./2733-neither-minimum-nor-maximum/solution.cpp) |
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | Easy | [C++](./2784-check-if-array-is-good/solution.cpp) |
+| 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | [C++](./2824-count-pairs-whose-sum-is-less-than-target/solution.cpp) |
 | 3414 | [Maximum Score of Non-overlapping Intervals](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/) | Hard | [C++](./3414-maximum-score-of-non-overlapping-intervals/solution.cpp) |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | Medium | [C++](./3551-minimum-swaps-to-sort-by-digit-sum/solution.cpp) |
 | 3727 | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | Medium | [C++](./3727-maximum-alternating-sum-of-squares/solution.cpp) |
@@ -1161,7 +1164,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 </details>
 
 <details>
-<summary><strong>Two Pointers (58)</strong></summary>
+<summary><strong>Two Pointers (59)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -1222,6 +1225,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | [C++](./2472-maximum-number-of-non-overlapping-palindrome-substrings/solution.cpp) |
 | 2540 | [Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) | Easy | [C++](./2540-minimum-common-value/solution.cpp) |
 | 2562 | [Find the Array Concatenation Value](https://leetcode.com/problems/find-the-array-concatenation-value/) | Easy | [C++](./2562-find-the-array-concatenation-value/solution.cpp) |
+| 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | [C++](./2824-count-pairs-whose-sum-is-less-than-target/solution.cpp) |
 | 3006 | [Find Beautiful Indices in the Given Array I](https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-i/) | Medium | [C++](./3006-find-beautiful-indices-in-the-given-array-i/solution.cpp) |
 
 </details>
@@ -1646,7 +1650,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 </details>
 
 <details>
-<summary><strong>Binary Search (32)</strong></summary>
+<summary><strong>Binary Search (33)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -1680,6 +1684,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2389 | [Longest Subsequence With Limited Sum](https://leetcode.com/problems/longest-subsequence-with-limited-sum/) | Easy | [C++](./2389-longest-subsequence-with-limited-sum/solution.cpp) |
 | 2529 | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/) | Easy | [C++](./2529-maximum-count-of-positive-integer-and-negative-integer/solution.cpp) |
 | 2540 | [Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) | Easy | [C++](./2540-minimum-common-value/solution.cpp) |
+| 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | [C++](./2824-count-pairs-whose-sum-is-less-than-target/solution.cpp) |
 | 3006 | [Find Beautiful Indices in the Given Array I](https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-i/) | Medium | [C++](./3006-find-beautiful-indices-in-the-given-array-i/solution.cpp) |
 | 3414 | [Maximum Score of Non-overlapping Intervals](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/) | Hard | [C++](./3414-maximum-score-of-non-overlapping-intervals/solution.cpp) |
 
@@ -2449,7 +2454,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## All Problems
 
 <details open>
-<summary><strong>All Solved Problems (508)</strong></summary>
+<summary><strong>All Solved Problems (509)</strong></summary>
 
 | # | Problem | Difficulty | Topics | Solution |
 | ---: | --- | :---: | --- | :---: |
@@ -2927,6 +2932,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | Easy | `Array`, `String` | [C++](./2788-split-strings-by-separator/solution.cpp) |
 | 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | Easy | `Math` | [C++](./2806-account-balance-after-rounded-purchase/solution.cpp) |
 | 2810 | [Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard/) | Easy | `String`, `Simulation` | [C++ (2)](./2810-faulty-keyboard) |
+| 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [C++](./2824-count-pairs-whose-sum-is-less-than-target/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
