@@ -8,12 +8,12 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 
 | Total | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **509** | 360 | 129 | 20 |
+| **510** | 361 | 129 | 20 |
 
 ## By Difficulty
 
 <details>
-<summary><strong>Easy (360)</strong></summary>
+<summary><strong>Easy (361)</strong></summary>
 
 | # | Problem | Topics | Solution |
 | ---: | --- | --- | :---: |
@@ -363,6 +363,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | `Math` | [C++](./2806-account-balance-after-rounded-purchase/solution.cpp) |
 | 2810 | [Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard/) | `String`, `Simulation` | [C++ (2)](./2810-faulty-keyboard) |
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [C++ (2)](./2824-count-pairs-whose-sum-is-less-than-target) |
+| 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | `Array`, `String` | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | `Array`, `Hash Table`, `Math` | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | `Math`, `Simulation` | [C++](./3360-stone-removal-game/solution.cpp) |
@@ -548,7 +549,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## By Topics
 
 <details>
-<summary><strong>Array (252)</strong></summary>
+<summary><strong>Array (253)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -780,6 +781,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | Easy | [C++](./2784-check-if-array-is-good/solution.cpp) |
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | Easy | [C++](./2788-split-strings-by-separator/solution.cpp) |
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | [C++ (2)](./2824-count-pairs-whose-sum-is-less-than-target) |
+| 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | Easy | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
@@ -808,7 +810,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 </details>
 
 <details>
-<summary><strong>String (160)</strong></summary>
+<summary><strong>String (161)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -967,6 +969,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2744 | [Find Maximum Number of String Pairs](https://leetcode.com/problems/find-maximum-number-of-string-pairs/) | Easy | [C++](./2744-find-maximum-number-of-string-pairs/solution.cpp) |
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | Easy | [C++](./2788-split-strings-by-separator/solution.cpp) |
 | 2810 | [Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard/) | Easy | [C++ (2)](./2810-faulty-keyboard) |
+| 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | Easy | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
 | 3006 | [Find Beautiful Indices in the Given Array I](https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-i/) | Medium | [C++](./3006-find-beautiful-indices-in-the-given-array-i/solution.cpp) |
 | 3498 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | Easy | [C++](./3498-reverse-degree-of-a-string/solution.cpp) |
 | 3841 | [Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | Hard | [C++](./3841-palindromic-path-queries-in-a-tree/solution.cpp) |
@@ -2454,7 +2457,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## All Problems
 
 <details open>
-<summary><strong>All Solved Problems (509)</strong></summary>
+<summary><strong>All Solved Problems (510)</strong></summary>
 
 | # | Problem | Difficulty | Topics | Solution |
 | ---: | --- | :---: | --- | :---: |
@@ -2933,6 +2936,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | Easy | `Math` | [C++](./2806-account-balance-after-rounded-purchase/solution.cpp) |
 | 2810 | [Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard/) | Easy | `String`, `Simulation` | [C++ (2)](./2810-faulty-keyboard) |
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [C++ (2)](./2824-count-pairs-whose-sum-is-less-than-target) |
+| 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | Easy | `Array`, `String` | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
