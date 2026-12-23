@@ -364,7 +364,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2810 | [Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard/) | `String`, `Simulation` | [C++ (2)](./2810-faulty-keyboard) |
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [C++ (2)](./2824-count-pairs-whose-sum-is-less-than-target) |
 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | `Array`, `String` | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
-| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | `Array`, `Hash Table`, `Prefix Sum` | [C++](./2848-points-that-intersect-with-cars/solution.cpp) |
+| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | `Array`, `Hash Table`, `Prefix Sum` | [C++ (2)](./2848-points-that-intersect-with-cars) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | `Array`, `Hash Table`, `Math` | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | `Math`, `Simulation` | [C++](./3360-stone-removal-game/solution.cpp) |
@@ -783,7 +783,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | Easy | [C++](./2788-split-strings-by-separator/solution.cpp) |
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | [C++ (2)](./2824-count-pairs-whose-sum-is-less-than-target) |
 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | Easy | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
-| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | [C++](./2848-points-that-intersect-with-cars/solution.cpp) |
+| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | [C++ (2)](./2848-points-that-intersect-with-cars) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
@@ -1089,7 +1089,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2744 | [Find Maximum Number of String Pairs](https://leetcode.com/problems/find-maximum-number-of-string-pairs/) | Easy | [C++](./2744-find-maximum-number-of-string-pairs/solution.cpp) |
 | 2748 | [Number of Beautiful Pairs](https://leetcode.com/problems/number-of-beautiful-pairs/) | Easy | [C++](./2748-number-of-beautiful-pairs/solution.cpp) |
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | Easy | [C++](./2784-check-if-array-is-good/solution.cpp) |
-| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | [C++](./2848-points-that-intersect-with-cars/solution.cpp) |
+| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | [C++ (2)](./2848-points-that-intersect-with-cars) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
@@ -1862,7 +1862,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2389 | [Longest Subsequence With Limited Sum](https://leetcode.com/problems/longest-subsequence-with-limited-sum/) | Easy | [C++](./2389-longest-subsequence-with-limited-sum/solution.cpp) |
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/) | Easy | [C++](./2485-find-the-pivot-integer/solution.cpp) |
 | 2574 | [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) | Easy | [C++](./2574-left-and-right-sum-differences/solution.cpp) |
-| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | [C++](./2848-points-that-intersect-with-cars/solution.cpp) |
+| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | [C++ (2)](./2848-points-that-intersect-with-cars) |
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Easy | [C++](./3364-minimum-positive-sum-subarray/solution.cpp) |
 | 3903 | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i/) | Easy | [C++](./3903-smallest-stable-index-i/solution.cpp) |
 | 3904 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii/) | Medium | [C++](./3904-smallest-stable-index-ii/solution.cpp) |
@@ -2941,7 +2941,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2810 | [Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard/) | Easy | `String`, `Simulation` | [C++ (2)](./2810-faulty-keyboard) |
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [C++ (2)](./2824-count-pairs-whose-sum-is-less-than-target) |
 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | Easy | `Array`, `String` | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
-| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | `Array`, `Hash Table`, `Prefix Sum` | [C++](./2848-points-that-intersect-with-cars/solution.cpp) |
+| 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | `Array`, `Hash Table`, `Prefix Sum` | [C++ (2)](./2848-points-that-intersect-with-cars) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
