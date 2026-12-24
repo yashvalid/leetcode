@@ -8,12 +8,12 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 
 | Total | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **511** | 362 | 129 | 20 |
+| **512** | 363 | 129 | 20 |
 
 ## By Difficulty
 
 <details>
-<summary><strong>Easy (362)</strong></summary>
+<summary><strong>Easy (363)</strong></summary>
 
 | # | Problem | Topics | Solution |
 | ---: | --- | --- | :---: |
@@ -365,6 +365,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [C++ (2)](./2824-count-pairs-whose-sum-is-less-than-target) |
 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | `Array`, `String` | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
 | 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | `Array`, `Hash Table`, `Prefix Sum` | [C++ (2)](./2848-points-that-intersect-with-cars) |
+| 2855 | [Minimum Right Shifts to Sort the Array](https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/) | `Array` | [C++](./2855-minimum-right-shifts-to-sort-the-array/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | `Array`, `Hash Table`, `Math` | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | `Math`, `Simulation` | [C++](./3360-stone-removal-game/solution.cpp) |
@@ -550,7 +551,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## By Topics
 
 <details>
-<summary><strong>Array (254)</strong></summary>
+<summary><strong>Array (255)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -784,6 +785,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | [C++ (2)](./2824-count-pairs-whose-sum-is-less-than-target) |
 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | Easy | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
 | 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | [C++ (2)](./2848-points-that-intersect-with-cars) |
+| 2855 | [Minimum Right Shifts to Sort the Array](https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/) | Easy | [C++](./2855-minimum-right-shifts-to-sort-the-array/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
@@ -2461,7 +2463,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## All Problems
 
 <details open>
-<summary><strong>All Solved Problems (511)</strong></summary>
+<summary><strong>All Solved Problems (512)</strong></summary>
 
 | # | Problem | Difficulty | Topics | Solution |
 | ---: | --- | :---: | --- | :---: |
@@ -2942,6 +2944,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2824 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/) | Easy | `Array`, `Two Pointers`, `Binary Search`, `Sorting` | [C++ (2)](./2824-count-pairs-whose-sum-is-less-than-target) |
 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | Easy | `Array`, `String` | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
 | 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | `Array`, `Hash Table`, `Prefix Sum` | [C++ (2)](./2848-points-that-intersect-with-cars) |
+| 2855 | [Minimum Right Shifts to Sort the Array](https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/) | Easy | `Array` | [C++](./2855-minimum-right-shifts-to-sort-the-array/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
