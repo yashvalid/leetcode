@@ -8,12 +8,12 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 
 | Total | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **513** | 364 | 129 | 20 |
+| **514** | 365 | 129 | 20 |
 
 ## By Difficulty
 
 <details>
-<summary><strong>Easy (364)</strong></summary>
+<summary><strong>Easy (365)</strong></summary>
 
 | # | Problem | Topics | Solution |
 | ---: | --- | --- | :---: |
@@ -367,6 +367,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | `Array`, `Hash Table`, `Prefix Sum` | [C++ (2)](./2848-points-that-intersect-with-cars) |
 | 2855 | [Minimum Right Shifts to Sort the Array](https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/) | `Array` | [C++](./2855-minimum-right-shifts-to-sort-the-array/solution.cpp) |
 | 2859 | [Sum of Values at Indices With K Set Bits](https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/) | `Array`, `Bit Manipulation` | [C++ (2)](./2859-sum-of-values-at-indices-with-k-set-bits) |
+| 2869 | [Minimum Operations to Collect Elements](https://leetcode.com/problems/minimum-operations-to-collect-elements/) | `Array`, `Hash Table`, `Bit Manipulation` | [C++](./2869-minimum-operations-to-collect-elements/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | `Array`, `Hash Table`, `Math` | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | `Math`, `Simulation` | [C++](./3360-stone-removal-game/solution.cpp) |
@@ -552,7 +553,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## By Topics
 
 <details>
-<summary><strong>Array (256)</strong></summary>
+<summary><strong>Array (257)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -788,6 +789,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | [C++ (2)](./2848-points-that-intersect-with-cars) |
 | 2855 | [Minimum Right Shifts to Sort the Array](https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/) | Easy | [C++](./2855-minimum-right-shifts-to-sort-the-array/solution.cpp) |
 | 2859 | [Sum of Values at Indices With K Set Bits](https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/) | Easy | [C++ (2)](./2859-sum-of-values-at-indices-with-k-set-bits) |
+| 2869 | [Minimum Operations to Collect Elements](https://leetcode.com/problems/minimum-operations-to-collect-elements/) | Easy | [C++](./2869-minimum-operations-to-collect-elements/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
@@ -985,7 +987,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 </details>
 
 <details>
-<summary><strong>Hash Table (111)</strong></summary>
+<summary><strong>Hash Table (112)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -1094,6 +1096,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2748 | [Number of Beautiful Pairs](https://leetcode.com/problems/number-of-beautiful-pairs/) | Easy | [C++](./2748-number-of-beautiful-pairs/solution.cpp) |
 | 2784 | [Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | Easy | [C++](./2784-check-if-array-is-good/solution.cpp) |
 | 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | [C++ (2)](./2848-points-that-intersect-with-cars) |
+| 2869 | [Minimum Operations to Collect Elements](https://leetcode.com/problems/minimum-operations-to-collect-elements/) | Easy | [C++](./2869-minimum-operations-to-collect-elements/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
@@ -1901,7 +1904,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 </details>
 
 <details>
-<summary><strong>Bit Manipulation (17)</strong></summary>
+<summary><strong>Bit Manipulation (18)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -1918,6 +1921,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2351 | [First Letter to Appear Twice](https://leetcode.com/problems/first-letter-to-appear-twice/) | Easy | [C++](./2351-first-letter-to-appear-twice/solution.cpp) |
 | 2506 | [Count Pairs Of Similar Strings](https://leetcode.com/problems/count-pairs-of-similar-strings/) | Easy | [C++](./2506-count-pairs-of-similar-strings/solution.cpp) |
 | 2859 | [Sum of Values at Indices With K Set Bits](https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/) | Easy | [C++ (2)](./2859-sum-of-values-at-indices-with-k-set-bits) |
+| 2869 | [Minimum Operations to Collect Elements](https://leetcode.com/problems/minimum-operations-to-collect-elements/) | Easy | [C++](./2869-minimum-operations-to-collect-elements/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 3644 | [Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | Medium | [C++](./3644-maximum-k-to-sort-a-permutation/solution.cpp) |
 | 3841 | [Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | Hard | [C++](./3841-palindromic-path-queries-in-a-tree/solution.cpp) |
@@ -2466,7 +2470,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## All Problems
 
 <details open>
-<summary><strong>All Solved Problems (513)</strong></summary>
+<summary><strong>All Solved Problems (514)</strong></summary>
 
 | # | Problem | Difficulty | Topics | Solution |
 | ---: | --- | :---: | --- | :---: |
@@ -2949,6 +2953,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2848 | [Points That Intersect With Cars](https://leetcode.com/problems/points-that-intersect-with-cars/) | Easy | `Array`, `Hash Table`, `Prefix Sum` | [C++ (2)](./2848-points-that-intersect-with-cars) |
 | 2855 | [Minimum Right Shifts to Sort the Array](https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/) | Easy | `Array` | [C++](./2855-minimum-right-shifts-to-sort-the-array/solution.cpp) |
 | 2859 | [Sum of Values at Indices With K Set Bits](https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/) | Easy | `Array`, `Bit Manipulation` | [C++ (2)](./2859-sum-of-values-at-indices-with-k-set-bits) |
+| 2869 | [Minimum Operations to Collect Elements](https://leetcode.com/problems/minimum-operations-to-collect-elements/) | Easy | `Array`, `Hash Table`, `Bit Manipulation` | [C++](./2869-minimum-operations-to-collect-elements/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
