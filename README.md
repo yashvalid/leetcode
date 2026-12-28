@@ -8,12 +8,12 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 
 | Total | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **514** | 365 | 129 | 20 |
+| **515** | 366 | 129 | 20 |
 
 ## By Difficulty
 
 <details>
-<summary><strong>Easy (365)</strong></summary>
+<summary><strong>Easy (366)</strong></summary>
 
 | # | Problem | Topics | Solution |
 | ---: | --- | --- | :---: |
@@ -368,6 +368,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2855 | [Minimum Right Shifts to Sort the Array](https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/) | `Array` | [C++](./2855-minimum-right-shifts-to-sort-the-array/solution.cpp) |
 | 2859 | [Sum of Values at Indices With K Set Bits](https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/) | `Array`, `Bit Manipulation` | [C++ (2)](./2859-sum-of-values-at-indices-with-k-set-bits) |
 | 2869 | [Minimum Operations to Collect Elements](https://leetcode.com/problems/minimum-operations-to-collect-elements/) | `Array`, `Hash Table`, `Bit Manipulation` | [C++](./2869-minimum-operations-to-collect-elements/solution.cpp) |
+| 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | `Math` | [C++](./2894-divisible-and-non-divisible-sums-difference/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | `Array`, `Hash Table`, `Math` | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | `Math`, `Simulation` | [C++](./3360-stone-removal-game/solution.cpp) |
@@ -1361,7 +1362,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 </details>
 
 <details>
-<summary><strong>Math (48)</strong></summary>
+<summary><strong>Math (49)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -1401,6 +1402,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2729 | [Check if The Number is Fascinating](https://leetcode.com/problems/check-if-the-number-is-fascinating/) | Easy | [C++](./2729-check-if-the-number-is-fascinating/solution.cpp) |
 | 2748 | [Number of Beautiful Pairs](https://leetcode.com/problems/number-of-beautiful-pairs/) | Easy | [C++](./2748-number-of-beautiful-pairs/solution.cpp) |
 | 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | Easy | [C++](./2806-account-balance-after-rounded-purchase/solution.cpp) |
+| 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | Easy | [C++](./2894-divisible-and-non-divisible-sums-difference/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | Easy | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [C++](./3360-stone-removal-game/solution.cpp) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | [C++](./3411-maximum-subarray-with-equal-products/solution.cpp) |
@@ -2470,7 +2472,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## All Problems
 
 <details open>
-<summary><strong>All Solved Problems (514)</strong></summary>
+<summary><strong>All Solved Problems (515)</strong></summary>
 
 | # | Problem | Difficulty | Topics | Solution |
 | ---: | --- | :---: | --- | :---: |
@@ -2954,6 +2956,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2855 | [Minimum Right Shifts to Sort the Array](https://leetcode.com/problems/minimum-right-shifts-to-sort-the-array/) | Easy | `Array` | [C++](./2855-minimum-right-shifts-to-sort-the-array/solution.cpp) |
 | 2859 | [Sum of Values at Indices With K Set Bits](https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/) | Easy | `Array`, `Bit Manipulation` | [C++ (2)](./2859-sum-of-values-at-indices-with-k-set-bits) |
 | 2869 | [Minimum Operations to Collect Elements](https://leetcode.com/problems/minimum-operations-to-collect-elements/) | Easy | `Array`, `Hash Table`, `Bit Manipulation` | [C++](./2869-minimum-operations-to-collect-elements/solution.cpp) |
+| 2894 | [Divisible and Non-divisible Sums Difference](https://leetcode.com/problems/divisible-and-non-divisible-sums-difference/) | Easy | `Math` | [C++](./2894-divisible-and-non-divisible-sums-difference/solution.cpp) |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | `Array`, `Hash Table`, `Greedy`, `Bit Manipulation` | [C++](./2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
