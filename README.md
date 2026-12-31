@@ -8,12 +8,12 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 
 | Total | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **517** | 368 | 129 | 20 |
+| **518** | 369 | 129 | 20 |
 
 ## By Difficulty
 
 <details>
-<summary><strong>Easy (368)</strong></summary>
+<summary><strong>Easy (369)</strong></summary>
 
 | # | Problem | Topics | Solution |
 | ---: | --- | --- | :---: |
@@ -372,6 +372,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2899 | [Last Visited Integers](https://leetcode.com/problems/last-visited-integers/) | `Array`, `Simulation` | [C++](./2899-last-visited-integers/solution.cpp) |
 | 2903 | [Find Indices With Index and Value Difference I](https://leetcode.com/problems/find-indices-with-index-and-value-difference-i/) | `Array`, `Two Pointers` | [C++](./2903-find-indices-with-index-and-value-difference-i/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
+| 2942 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character/) | `Array`, `String` | [C++](./2942-find-words-containing-character/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | `Array`, `Hash Table`, `Math` | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | `Math`, `Simulation` | [C++](./3360-stone-removal-game/solution.cpp) |
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | `Array`, `Sliding Window`, `Prefix Sum` | [C++](./3364-minimum-positive-sum-subarray/solution.cpp) |
@@ -556,7 +557,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## By Topics
 
 <details>
-<summary><strong>Array (259)</strong></summary>
+<summary><strong>Array (260)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -798,6 +799,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2903 | [Find Indices With Index and Value Difference I](https://leetcode.com/problems/find-indices-with-index-and-value-difference-i/) | Easy | [C++](./2903-find-indices-with-index-and-value-difference-i/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
+| 2942 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character/) | Easy | [C++](./2942-find-words-containing-character/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | Easy | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3364 | [Minimum Positive Sum Subarray](https://leetcode.com/problems/minimum-positive-sum-subarray/) | Easy | [C++](./3364-minimum-positive-sum-subarray/solution.cpp) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | [C++](./3411-maximum-subarray-with-equal-products/solution.cpp) |
@@ -823,7 +825,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 </details>
 
 <details>
-<summary><strong>String (161)</strong></summary>
+<summary><strong>String (162)</strong></summary>
 
 | # | Problem | Difficulty | Solution |
 | ---: | --- | :---: | :---: |
@@ -983,6 +985,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2788 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator/) | Easy | [C++](./2788-split-strings-by-separator/solution.cpp) |
 | 2810 | [Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard/) | Easy | [C++ (2)](./2810-faulty-keyboard) |
 | 2828 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words/) | Easy | [C++](./2828-check-if-a-string-is-an-acronym-of-words/solution.cpp) |
+| 2942 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character/) | Easy | [C++](./2942-find-words-containing-character/solution.cpp) |
 | 3006 | [Find Beautiful Indices in the Given Array I](https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-i/) | Medium | [C++](./3006-find-beautiful-indices-in-the-given-array-i/solution.cpp) |
 | 3498 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | Easy | [C++](./3498-reverse-degree-of-a-string/solution.cpp) |
 | 3841 | [Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | Hard | [C++](./3841-palindromic-path-queries-in-a-tree/solution.cpp) |
@@ -2478,7 +2481,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 ## All Problems
 
 <details open>
-<summary><strong>All Solved Problems (517)</strong></summary>
+<summary><strong>All Solved Problems (518)</strong></summary>
 
 | # | Problem | Difficulty | Topics | Solution |
 | ---: | --- | :---: | --- | :---: |
@@ -2968,6 +2971,7 @@ Personal archive of accepted LeetCode solutions, synced automatically using [lee
 | 2903 | [Find Indices With Index and Value Difference I](https://leetcode.com/problems/find-indices-with-index-and-value-difference-i/) | Easy | `Array`, `Two Pointers` | [C++](./2903-find-indices-with-index-and-value-difference-i/solution.cpp) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2913-subarrays-distinct-element-sum-of-squares-i/solution.cpp) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/) | Hard | `Array`, `Hash Table`, `Binary Indexed Tree`, `Segment Tree` | [C++](./2916-subarrays-distinct-element-sum-of-squares-ii/solution.cpp) |
+| 2942 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character/) | Easy | `Array`, `String` | [C++](./2942-find-words-containing-character/solution.cpp) |
 | 3006 | [Find Beautiful Indices in the Given Array I](https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-i/) | Medium | `Two Pointers`, `String`, `Binary Search`, `Rolling Hash`, `String Matching`, `Hash Function`, `Z Algorithm`, `Knuth–Morris–Pratt Algorithm`, `Boyer–Moore String-Search Algorithm` | [C++](./3006-find-beautiful-indices-in-the-given-array-i/solution.cpp) |
 | 3289 | [The Two Sneaky Numbers of Digitville](https://leetcode.com/problems/the-two-sneaky-numbers-of-digitville/) | Easy | `Array`, `Hash Table`, `Math` | [C++](./3289-the-two-sneaky-numbers-of-digitville/solution.cpp) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | `Math`, `Simulation` | [C++](./3360-stone-removal-game/solution.cpp) |
